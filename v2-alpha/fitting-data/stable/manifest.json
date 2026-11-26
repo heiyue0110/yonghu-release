@@ -5,12 +5,12 @@
   "engine": {
     "name": "eve-fit-engine",
     "dataContract": "0.1",
-    "version": "0.2.29"
+    "version": "0.2.30"
   },
-  "version": "e45f8f444b7c",
-  "builtAt": "2026-11-24T15:40:41.179Z",
-  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/ve45f8f444b7c/",
-  "totalBytes": 8649014,
+  "version": "db37d5fff2f3",
+  "builtAt": "2026-11-25T15:24:52.167Z",
+  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/vdb37d5fff2f3/",
+  "totalBytes": 8649043,
   "files": {
     "attributes.json": {
       "bytes": 264363,
@@ -23,8 +23,8 @@
       "entries": 60
     },
     "effects.json": {
-      "bytes": 1640954,
-      "sha256": "2f73cdc6a892b846c6f599f0114282a70c8fc8b477aff2bde5e56d05fc6d4625",
+      "bytes": 1640976,
+      "sha256": "67a6472be23a24bcd736a03d4422e159eeac3dc5a45cac85221c4bc9e4b75bf4",
       "entries": 3499
     },
     "meta-groups.json": {
@@ -68,8 +68,8 @@
       "entries": 430
     },
     "types/modules.json": {
-      "bytes": 2625565,
-      "sha256": "db06d1e4202a3a39d06fea6efd2a3de92a01c4797b36509d7c41ca9a166883e0",
+      "bytes": 2625572,
+      "sha256": "38abf9d19d5391f44f96568e181c1b9650a69da00943d48c744a9cbd0c783bdf",
       "entries": 4043
     },
     "types/charges.json": {
