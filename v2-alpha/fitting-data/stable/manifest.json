@@ -5,12 +5,12 @@
   "engine": {
     "name": "eve-fit-engine",
     "dataContract": "0.1",
-    "version": "0.2.32"
+    "version": "0.2.33"
   },
-  "version": "2e60fe0ecccd",
-  "builtAt": "2026-11-27T14:52:15.927Z",
-  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/v2e60fe0ecccd/",
-  "totalBytes": 8649043,
+  "version": "d46bb020f6ff",
+  "builtAt": "2026-12-01T23:39:33.814Z",
+  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/vd46bb020f6ff/",
+  "totalBytes": 8649132,
   "files": {
     "attributes.json": {
       "bytes": 264363,
@@ -43,9 +43,9 @@
       "entries": 985
     },
     "market-groups.json": {
-      "bytes": 199374,
-      "sha256": "3a50893fb06b3430b867a561223c89f5792f6de31916e9b5adece344cf54f2c0",
-      "entries": 2125
+      "bytes": 199463,
+      "sha256": "ded30a1812e4c3d524e9ed3d4237488d18fb7493053cc0024cf5595b29a297d7",
+      "entries": 2126
     },
     "clone-grades.json": {
       "bytes": 18709,
