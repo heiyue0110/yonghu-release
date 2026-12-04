@@ -5,11 +5,11 @@
   "engine": {
     "name": "eve-fit-engine",
     "dataContract": "0.1",
-    "version": "0.2.33"
+    "version": "0.2.35"
   },
-  "version": "d46bb020f6ff",
-  "builtAt": "2026-12-01T23:39:33.814Z",
-  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/vd46bb020f6ff/",
+  "version": "71a5366002ed",
+  "builtAt": "2026-12-03T04:47:27.900Z",
+  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/v71a5366002ed/",
   "totalBytes": 8649132,
   "files": {
     "attributes.json": {
