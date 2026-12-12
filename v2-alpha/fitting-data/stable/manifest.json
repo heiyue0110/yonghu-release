@@ -5,17 +5,17 @@
   "engine": {
     "name": "eve-fit-engine",
     "dataContract": "0.1",
-    "version": "0.2.38"
+    "version": "0.2.39"
   },
-  "version": "f59425d637f2",
-  "builtAt": "2026-12-07T16:48:34.186Z",
-  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/vf59425d637f2/",
-  "totalBytes": 8649131,
+  "version": "a9d31deec7b1",
+  "builtAt": "2026-12-12T17:34:40.872Z",
+  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/va9d31deec7b1/",
+  "totalBytes": 8691261,
   "files": {
     "attributes.json": {
-      "bytes": 264362,
-      "sha256": "80142ddc21a63c3d556ac828e7ab6292747f9f3bcf6bc92df91526b0387c7a4b",
-      "entries": 1332
+      "bytes": 265147,
+      "sha256": "f25c04cba3657791bb7612bd34f4f9d5e28f5c69f2c5c28004a2b17d87acf1e3",
+      "entries": 1336
     },
     "units.json": {
       "bytes": 3458,
@@ -23,9 +23,9 @@
       "entries": 60
     },
     "effects.json": {
-      "bytes": 1640976,
-      "sha256": "67a6472be23a24bcd736a03d4422e159eeac3dc5a45cac85221c4bc9e4b75bf4",
-      "entries": 3499
+      "bytes": 1650970,
+      "sha256": "164b16e5ea90e09ac1bd9ad710731f5794e74585992239de51f694b0a313972d",
+      "entries": 3515
     },
     "meta-groups.json": {
       "bytes": 1301,
@@ -38,14 +38,14 @@
       "entries": 33
     },
     "groups.json": {
-      "bytes": 65521,
-      "sha256": "7f7e8c9923727cb99b875cde92443b464e6a7ef8c5e2c668d8c4f30bf3cf9813",
-      "entries": 985
+      "bytes": 65589,
+      "sha256": "49d31ee826b1457dc06b17733104c47bbfe4f970e2068ff93cfb0e1341882526",
+      "entries": 986
     },
     "market-groups.json": {
-      "bytes": 199463,
-      "sha256": "ded30a1812e4c3d524e9ed3d4237488d18fb7493053cc0024cf5595b29a297d7",
-      "entries": 2126
+      "bytes": 199565,
+      "sha256": "e12a88203a94f51b4dbe5e2938fed5d2fd9ad1141e002e09c9dda3b5fb8873fb",
+      "entries": 2127
     },
     "clone-grades.json": {
       "bytes": 18709,
@@ -53,24 +53,24 @@
       "entries": 4
     },
     "dbuff-collections.json": {
-      "bytes": 115411,
-      "sha256": "4ea181477a04bc7d753889fe74a27f1e9a86f4d443bb88a9f09ff2900ebfbf24",
-      "entries": 373
+      "bytes": 116303,
+      "sha256": "3eff8365899952054e76dc151a90b8b2b33f08583849adb9bc67cd68b0c7d6aa",
+      "entries": 375
     },
     "dynamic-attributes.json": {
-      "bytes": 153951,
-      "sha256": "6585befeedffed9052b8006e2775306f9c18046cb4cd86a25d2c93a83cb8ace8",
+      "bytes": 154167,
+      "sha256": "1e98fe620d9ccd61832d21c8950371506f37dbe19f0734f384d2d732298a57b1",
       "entries": 441
     },
     "types/ships.json": {
       "bytes": 937089,
-      "sha256": "d9806adad75572bfd87cb7610966069cd904216c94b8732dbc72efe9c565afb4",
+      "sha256": "b2b11f82cb42d700c2305669daa22813327ed5907f5092ebf56c1cf44016c152",
       "entries": 430
     },
     "types/modules.json": {
-      "bytes": 2625572,
-      "sha256": "38abf9d19d5391f44f96568e181c1b9650a69da00943d48c744a9cbd0c783bdf",
-      "entries": 4043
+      "bytes": 2644791,
+      "sha256": "660ee0b956e9e6901f71790ae78ce954463d9a77f2ec07f214a5beceb37cbbe4",
+      "entries": 4072
     },
     "types/charges.json": {
       "bytes": 599962,
@@ -88,9 +88,9 @@
       "entries": 94
     },
     "types/implants.json": {
-      "bytes": 567765,
-      "sha256": "74b3d631dc5bf881d30d0da4953c8e6912ec451eefd5b770879694d277d5dfac",
-      "entries": 1308
+      "bytes": 578540,
+      "sha256": "a960c66b70e07443808b7a9823f2c435d9163f2ba0ad25b75e1dd94769145923",
+      "entries": 1335
     },
     "types/subsystems.json": {
       "bytes": 36381,
@@ -103,8 +103,8 @@
       "entries": 513
     },
     "types/system-effects.json": {
-      "bytes": 38068,
-      "sha256": "b0fbab034e07a0a7e6a2c12a9d9d279ba4b1d8cfd68c448b7013b4ecb9977d55",
+      "bytes": 38147,
+      "sha256": "306daecae0056bcad36dec43de7c8de932301579cd530613a2bcdb1d97bd150d",
       "entries": 115
     },
     "types/structures.json": {
@@ -119,7 +119,7 @@
     },
     "types/mutaplasmids.json": {
       "bytes": 566331,
-      "sha256": "46467651b2057f16bb4af99b338ea2bcf9286919dfdd61a5a4c9cf5af23b646c",
+      "sha256": "b723c6edfcdacf4d74bfd0ffda676af44d8a23002427b7e8e2ad07803cb0ac19",
       "entries": 2874
     }
   }
