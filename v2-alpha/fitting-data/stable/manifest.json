@@ -5,12 +5,12 @@
   "engine": {
     "name": "eve-fit-engine",
     "dataContract": "0.1",
-    "version": "0.2.39"
+    "version": "0.2.40"
   },
-  "version": "a9d31deec7b1",
-  "builtAt": "2026-12-12T17:34:40.872Z",
-  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/va9d31deec7b1/",
-  "totalBytes": 8691261,
+  "version": "63083e178cfe",
+  "builtAt": "2026-12-12T20:46:52.030Z",
+  "datasetUrl": "https://heiyue0110.github.io/yonghu-release/v2-alpha/fitting-data/datasets/v63083e178cfe/",
+  "totalBytes": 8737209,
   "files": {
     "attributes.json": {
       "bytes": 265147,
@@ -63,28 +63,28 @@
       "entries": 441
     },
     "types/ships.json": {
-      "bytes": 937089,
-      "sha256": "b2b11f82cb42d700c2305669daa22813327ed5907f5092ebf56c1cf44016c152",
+      "bytes": 942638,
+      "sha256": "9f735c453b148c1b6fb9b7ec78a645d919c1cd698bd524050e9f5e7d8d3174a1",
       "entries": 430
     },
     "types/modules.json": {
-      "bytes": 2644791,
-      "sha256": "660ee0b956e9e6901f71790ae78ce954463d9a77f2ec07f214a5beceb37cbbe4",
+      "bytes": 2673295,
+      "sha256": "76758865de7ab229260fe5c353faeb98c73de5555b748770c263eb000558c721",
       "entries": 4072
     },
     "types/charges.json": {
-      "bytes": 599962,
-      "sha256": "fdc722cb9778801ed560b21638fbe85ac8c04557b23d3209a8ddacf15b76b2a9",
+      "bytes": 604846,
+      "sha256": "f7ac23783010c17b89f7874b6966c922b096e958349e20afea80c1026a3c7053",
       "entries": 1017
     },
     "types/drones.json": {
-      "bytes": 195383,
-      "sha256": "849e775483d7289ede0820edffd9826db2f8a284c1b8fc32f125241f396c18ac",
+      "bytes": 197212,
+      "sha256": "dd1d9946850d57ca3ee9a918f9c9984387f7da758495d3eefccd6f3a087dc073",
       "entries": 154
     },
     "types/fighters.json": {
-      "bytes": 135182,
-      "sha256": "f037461d602404830e041aa5569debde47c0d53bab0f5ae48bec22a37385cf2f",
+      "bytes": 136310,
+      "sha256": "e4637ddf010356a5da08f9976aa302af295fa9dfcd65b5afb63c7f19a8c532a0",
       "entries": 94
     },
     "types/implants.json": {
@@ -93,8 +93,8 @@
       "entries": 1335
     },
     "types/subsystems.json": {
-      "bytes": 36381,
-      "sha256": "5faee9acb14b2eba50616a5a9728fec35923db4365a37f2390dcc6640e3d2fdb",
+      "bytes": 36537,
+      "sha256": "4cfe8ff17e6461db963acbddaec9b8932334c2a51b8ade59fee2ea3d6ed78182",
       "entries": 48
     },
     "types/skills.json": {
@@ -108,13 +108,13 @@
       "entries": 115
     },
     "types/structures.json": {
-      "bytes": 32031,
-      "sha256": "2b6943bacdc163e28100e9ab0b1e8bb65904c05ce63565c01d2da91a58eda59c",
+      "bytes": 32302,
+      "sha256": "75221d9828b892f0d639d65ae97e8368d0539e7ba5f87f898728d51d944bf34d",
       "entries": 18
     },
     "types/structure-modules.json": {
-      "bytes": 246957,
-      "sha256": "4e20d7480ed3cd7920ec58c1c75a2a53deb694b054e9df48f33f0b080565d32e",
+      "bytes": 250584,
+      "sha256": "359a9b2cce8e695e50e221f3eb048c22634b681f8a247530f246785d6f4f6d18",
       "entries": 356
     },
     "types/mutaplasmids.json": {
