@@ -1,13 +1,13 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "channel": "stable",
-  "notes": "设置数据页重整与页签吸顶、更新要点弹窗、EVE 总览覆盖工具修正、配装弹药平铺、更新入口去重；全局快捷键冲突自动换备选键。",
-  "pub_date": "2026-10-23T11:39:23.524Z",
+  "notes": "- 市场查价：搜索改为本地中文名称优先，输入物品名即时出结果；本地未命中时提示正在联网补充。",
+  "pub_date": "2026-12-19T09:48:04.198Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/heiyue0110/yonghu-release/releases/download/v2.0.1/EverFox_2.0.1_x64_setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGhCdkc0RkNkTjZZWW41T00wbmRjVzcwUmJuQmlkZXlXZHNmZHZOK0kvR2Q0VWgwZmd1UjRrN2tOM2RtclRIUnRreHZaMUtYUkFRMGpxMnFXSGJ5N1pVNjMyTlVqeFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzU0MTc5CWZpbGU65rC454uQXzIuMC4xX3g2NC1zZXR1cC5leGUKMkNwK213OVBGTlJSUW9yNTFGZVUrWTQ1aE5hWCtBNmxhaTNjWlkvTlJEeFBrWXpUclhjN1ljRVBJeE1VV0VDV2RxN1BXL2p6UlVjSUc0QmRQdngvRGc9PQo=",
-      "sha256": "3846ACE83A299A20A1B756D87C00314C63C3E26B44F3F4384C5B6C881AB21A1C"
+      "url": "https://github.com/heiyue0110/yonghu-release/releases/download/v2.0.2/EverFox_2.0.2_x64_setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGhCdkc0RkNkTjZJSWFESlB2eDB5RERXZDhHMU1WKytHZUlEMmFxT3FXZC9RbVNDQUoxQ0haSEJTNUYzN0pidEdaVGIzUGt3ZWVCVmNQMnA2ZUJ5RG9Qd1F0dEc0dEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjczNjgzCWZpbGU65rC454uQXzIuMC4yX3g2NC1zZXR1cC5leGUKc2Z6a1E2SnZPam84bzBiRUNoL29iNDVWMWZhczQ2YlBwTXdSUlFqbHArZ0U1NzhhYWVSQ0FBeXJJV09aZjlPdmhvb05PYUpOd0hyQVkzdUgySk9tQ3c9PQo=",
+      "sha256": "4390B4304918BF7FCCA12A284088D1C29D1C9A3577B8450A1473DF1212894620"
     }
   }
 }
